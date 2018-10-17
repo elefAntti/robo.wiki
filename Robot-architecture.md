@@ -7,3 +7,5 @@ Each state implements:
 * exit - Called on state exit
 * (for the behavior tree version) get_state - idle, ready_to_run, running, done
 
+There is a robot class containing the common state and services: sensor readings, motor commands
+the top level is sense-plan-act loop. 
